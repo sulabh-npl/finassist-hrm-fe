@@ -1,0 +1,34 @@
+# robots.txt - Restrict crawling to landing page only
+
+User-agent: *
+# Block frequent scraping - wait 10 seconds between requests
+Crawl-delay: 10
+
+# Disallow all paths
+Disallow: /
+
+# Allow only the landing page
+Allow: /$
+
+# Block common bot paths
+Disallow: /api/
+Disallow: /auth/
+Disallow: /org/
+Disallow: /settings/
+Disallow: /dashboard/
+
+# Block aggressive bots entirely
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
+
+User-agent: BLEXBot
+Disallow: /
